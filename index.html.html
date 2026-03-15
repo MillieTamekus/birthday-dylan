@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy 28th Birthday My Dylan!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Happy 28th Birthday My Dylan! 🎂</h1>
+
+    <div id="floating"></div>
+
+    <div id="scenes">
+      <div id="scene1" class="scene">
+        <p class="scene-word">I</p>
+        <pre class="emoji">🫂</pre>
+      </div>
+
+      <div id="scene2" class="scene">
+        <p class="scene-word">LOVE</p>
+        <pre class="emoji">🧑🏻‍❤️‍💋‍👩🏼</pre>
+      </div>
+
+      <div id="scene3" class="scene">
+        <p class="scene-word">YOU</p>
+        <pre class="emoji">🧎🏼‍♀️</pre>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button onclick="showScene(1)">💌 Scene 1</button>
+      <button onclick="showScene(2)">💕 Scene 2</button>
+      <button onclick="showScene(3)">🌸 Scene 3</button>
+      <button onclick="revealMessage()">📝 Reveal My Message</button>
+    </div>
+
+    <div id="message"></div>
+  </div>
+
+  <audio id="bgMusic" loop autoplay>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
